@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weather Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>🌦 Weather Dashboard</h2>
+
+<div class="search-wrapper">
+    <div class="card search-card">
+        <input type="text" id="searchCity" placeholder="Search city">
+        <button onclick="searchCity()">Search</button>
+    </div>
+</div>
+
+<div class="slider-controls">
+    <button onclick="slideLeft()">◀</button>
+    <button onclick="slideRight()">▶</button>
+</div>
+
+<div class="slider">
+    <div class="cards" id="cards">
+        <div class="card" data-city="Mumbai" onclick="loadWeather('Mumbai', this)">Mumbai</div>
+        <div class="card" data-city="Delhi" onclick="loadWeather('Delhi', this)">Delhi</div>
+        <div class="card" data-city="Pune" onclick="loadWeather('Pune', this)">Pune</div>
+        <div class="card" data-city="Bangalore" onclick="loadWeather('Bangalore', this)">Bangalore</div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

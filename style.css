@@ -1,0 +1,88 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url('https://i.pinimg.com/736x/aa/aa/e2/aaaae2d3f951d9d97be688aec85d3946.jpg')
+        center/cover no-repeat fixed;
+    text-align: center;
+}
+
+h2 {
+    margin: 10px 0;
+    color: black;
+}
+
+/* Search Card */
+.search-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.search-card input {
+    width: 90%;
+    padding: 8px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    border: 2px solid black;
+}
+
+.search-card button {
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: none;
+    background: #2c2b29;
+    color: white;
+    cursor: pointer;
+}
+
+/* Slider */
+.slider {
+    width: 100%;
+    overflow: hidden;
+    padding: 10px;
+}
+
+.cards {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+}
+
+/* Card */
+.card {
+    min-width: 260px;
+    min-height: 260px;   /* keeps card nice */
+    background: rgba(225, 228, 227, 0.95);
+    color: black;
+    padding: 14px;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: box-shadow 0.5s ease, border 0.5s ease;
+    position: relative;
+    text-align: left;
+}
+
+
+/* Highlight */
+.card.highlight {
+    border: 5px solid rgb(140, 61, 103);
+    background-color: rgb(71, 234, 234);
+}
+
+/* Weather icon */
+.weather-icon {
+    width: 50px;
+    height: 50px;
+}
+
+/* Slider Buttons */
+.slider-controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
